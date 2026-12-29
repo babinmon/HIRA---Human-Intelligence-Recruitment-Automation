@@ -1,0 +1,129 @@
+{
+  "candidate_name": "Alex Tester",
+  "candidate_role": "Software Engineer",
+  "candidate_experience": "3 years",
+  "interview_date": "2026-08-02 17:22",
+  "duration_minutes": 0.0,
+  "questions_asked": 10,
+  "candidate_summary": "Alex Tester is a 3 years professional applying for the Software Engineer role. The interview covered 10 questions across 10 competency areas over approximately 0.0 minutes. Overall performance was average with a weighted score of 6.95/10. Key strengths were observed in leadership and decision making. Hiring recommendation: Borderline.",
+  "communication": {
+    "score": 4.3,
+    "evidence": [
+      "Scored 10.0/10 on 'Team Collaboration' question.",
+      "Scored 7.8/10 on 'Team Collaboration' question.",
+      "Answer depth 10.0/10 with 84 words on 'Adaptability' question.",
+      "Answer depth 7.8/10 with 82 words on 'Work Style' question.",
+      "Answer depth 8.8/10 with 75 words on 'Leadership' question.",
+      "Answer depth 4.4/10 with 26 words on 'Work Style' question.",
+      "Answer depth 3.8/10 with 16 words on 'Work Style' question.",
+      "Answer depth 3.8/10 with 32 words on 'Adaptability' question.",
+      "Answer depth 3.8/10 with 16 words on 'Adaptability' question.",
+      "Answer depth 3.8/10 with 31 words on 'Career Goals' question."
+    ]
+  },
+  "confidence": {
+    "score": 4.6,
+    "evidence": [
+      "Used 4 confident/positive expressions in answer.",
+      "Used 1 confident/positive expressions in answer.",
+      "Used 4 confident/positive expressions in answer.",
+      "Used 1 confident/positive expressions in answer.",
+      "Scored 8.8/10 on 'Leadership' question.",
+      "Answer depth 4.4/10 on 'Work Style' question.",
+      "Used 2 confident/positive expressions in answer.",
+      "Answer depth 3.8/10 on 'Adaptability' question.",
+      "Used 2 confident/positive expressions in answer.",
+      "Scored 3.8/10 on 'Career Goals' question."
+    ]
+  },
+  "leadership": {
+    "score": 10.0,
+    "evidence": [
+      "Leadership question answered with depth 8.8/10; STAR: ['Result']."
+    ]
+  },
+  "teamwork": {
+    "score": 9.6,
+    "evidence": [
+      "Teamwork question — 102 words, STAR components: ['Situation', 'Action', 'Result'].",
+      "Teamwork question — 82 words, STAR components: ['Situation', 'Action', 'Result']."
+    ]
+  },
+  "problem_solving": {
+    "score": 5.4,
+    "evidence": [
+      "Scored 10.0/10 on 'Adaptability' question.",
+      "Scored 7.8/10 on 'Work Style' question.",
+      "Scored 8.8/10 on 'Leadership' question.",
+      "Scored 4.4/10 on 'Work Style' question.",
+      "Scored 3.8/10 on 'Work Style' question.",
+      "Scored 3.8/10 on 'Adaptability' question.",
+      "Scored 3.8/10 on 'Adaptability' question."
+    ]
+  },
+  "adaptability": {
+    "score": 5.3,
+    "evidence": [
+      "Adaptability question — depth 10.0/10.",
+      "Adaptability question — depth 7.8/10.",
+      "Adaptability question — depth 4.4/10.",
+      "Adaptability question — depth 3.8/10.",
+      "Adaptability question — depth 3.8/10.",
+      "Adaptability question — depth 3.8/10."
+    ]
+  },
+  "decision_making": {
+    "score": 10.0,
+    "evidence": [
+      "Decision-making question — depth 8.8/10, STAR: ['Result']."
+    ]
+  },
+  "professionalism": {
+    "score": 6.5,
+    "evidence": [
+      "Gave a well-structured, complete answer using STAR components.",
+      "Gave a well-structured, complete answer using STAR components.",
+      "Gave a well-structured, complete answer using STAR components.",
+      "Scored 7.8/10 on 'Work Style' question.",
+      "Scored 4.4/10 on 'Work Style' question.",
+      "Scored 3.8/10 on 'Work Style' question."
+    ]
+  },
+  "emotional_intelligence": {
+    "score": 9.6,
+    "evidence": [
+      "EI/Conflict question answered — depth 10.0/10.",
+      "EI/Conflict question answered — depth 7.8/10."
+    ]
+  },
+  "learning_ability": {
+    "score": 4.7,
+    "evidence": [
+      "Demonstrated reflection and learning from experience.",
+      "Demonstrated reflection and learning from experience.",
+      "Demonstrated reflection and learning from experience.",
+      "Demonstrated reflection and learning from experience.",
+      "Demonstrated reflection and learning from experience.",
+      "Scored 3.8/10 on 'Adaptability' question.",
+      "Demonstrated reflection and learning from experience.",
+      "Scored 3.8/10 on 'Career Goals' question."
+    ]
+  },
+  "strengths": [
+    "Leadership (score: 10.0/10)",
+    "Decision Making (score: 10.0/10)",
+    "Teamwork (score: 9.6/10)"
+  ],
+  "areas_for_improvement": [
+    "Communication (score: 4.26/10) — could benefit from further development.",
+    "Confidence (score: 4.59/10) — could benefit from further development.",
+    "Learning Ability (score: 4.72/10) — could benefit from further development."
+  ],
+  "behavioral_observations": [
+    "Demonstrated strong use of structured storytelling (STAR method) across multiple answers."
+  ],
+  "overall_score": 69.5,
+  "recommendation": "Borderline",
+  "recommendation_reason": "Based on 10 interview questions, the candidate achieved an overall weighted score of 6.95/10. Communication: 4.3/10, Leadership: 10.0/10, Problem Solving: 5.4/10, Teamwork: 9.6/10, Confidence: 4.6/10. The candidate showed potential but had mixed performance in some key areas. A second-round interview or skills assessment is recommended before a final decision.",
+  "confidence_level": "High"
+}

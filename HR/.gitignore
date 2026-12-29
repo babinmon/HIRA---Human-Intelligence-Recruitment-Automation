@@ -1,0 +1,14 @@
+# Dataset files — too large for GitHub (1.1 GB / 559 MB)
+hr_interview_questions_dataset.json
+hr_interview_questions_dataset_half.json
+
+# node_modules
+hira_acie/frontend/node_modules/
+hira_acie/frontend/dist/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store

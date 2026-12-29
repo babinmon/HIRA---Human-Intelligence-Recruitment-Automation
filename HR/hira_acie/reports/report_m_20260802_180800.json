@@ -1,0 +1,120 @@
+{
+  "candidate_name": "M",
+  "candidate_role": "Software Engineer",
+  "candidate_experience": "fresher",
+  "interview_date": "2026-08-02 18:08",
+  "duration_minutes": 1.1,
+  "questions_asked": 10,
+  "candidate_summary": "M is a fresher professional applying for the Software Engineer role. The interview covered 10 questions across 8 competency areas over approximately 1.1 minutes. Overall performance was weak with a weighted score of 1.89/10. Key strengths were observed in leadership and professionalism. Hiring recommendation: No Hire.",
+  "communication": {
+    "score": 1.1,
+    "evidence": [
+      "Scored 1.1/10 on 'Team Collaboration' question.",
+      "Scored 1.1/10 on 'Team Collaboration' question.",
+      "Scored 1.1/10 on 'Team Collaboration' question.",
+      "Scored 1.1/10 on 'Conflict Resolution' question.",
+      "Scored 1.1/10 on 'Conflict Resolution' question.",
+      "Scored 1.1/10 on 'Conflict Resolution' question.",
+      "Answer depth 1.1/10 with 1 words on 'Adaptability' question.",
+      "Answer depth 1.1/10 with 1 words on 'Adaptability' question.",
+      "Answer depth 1.1/10 with 1 words on 'Adaptability' question.",
+      "Answer depth 1.1/10 with 1 words on 'Motivation' question."
+    ]
+  },
+  "confidence": {
+    "score": 1.1,
+    "evidence": [
+      "Answer depth 1.1/10 on 'Team Collaboration' question.",
+      "Answer depth 1.1/10 on 'Team Collaboration' question.",
+      "Answer depth 1.1/10 on 'Team Collaboration' question.",
+      "Answer depth 1.1/10 on 'Conflict Resolution' question.",
+      "Answer depth 1.1/10 on 'Conflict Resolution' question.",
+      "Answer depth 1.1/10 on 'Conflict Resolution' question.",
+      "Answer depth 1.1/10 on 'Adaptability' question.",
+      "Answer depth 1.1/10 on 'Adaptability' question.",
+      "Answer depth 1.1/10 on 'Adaptability' question.",
+      "Scored 1.1/10 on 'Motivation' question."
+    ]
+  },
+  "leadership": {
+    "score": 5.0,
+    "evidence": []
+  },
+  "teamwork": {
+    "score": 1.1,
+    "evidence": [
+      "Teamwork question — 1 words, STAR components: [].",
+      "Teamwork question — 1 words, STAR components: [].",
+      "Teamwork question — 1 words, STAR components: []."
+    ]
+  },
+  "problem_solving": {
+    "score": 1.1,
+    "evidence": [
+      "Scored 1.1/10 on 'Conflict Resolution' question.",
+      "Scored 1.1/10 on 'Conflict Resolution' question.",
+      "Scored 1.1/10 on 'Conflict Resolution' question.",
+      "Scored 1.1/10 on 'Adaptability' question.",
+      "Scored 1.1/10 on 'Adaptability' question.",
+      "Scored 1.1/10 on 'Adaptability' question."
+    ]
+  },
+  "adaptability": {
+    "score": 1.1,
+    "evidence": [
+      "Adaptability question — depth 1.1/10.",
+      "Adaptability question — depth 1.1/10.",
+      "Adaptability question — depth 1.1/10."
+    ]
+  },
+  "decision_making": {
+    "score": 1.1,
+    "evidence": [
+      "Decision-making question — depth 1.1/10, STAR: [].",
+      "Decision-making question — depth 1.1/10, STAR: [].",
+      "Decision-making question — depth 1.1/10, STAR: []."
+    ]
+  },
+  "professionalism": {
+    "score": 5.0,
+    "evidence": []
+  },
+  "emotional_intelligence": {
+    "score": 1.1,
+    "evidence": [
+      "EI/Conflict question answered — depth 1.1/10.",
+      "EI/Conflict question answered — depth 1.1/10.",
+      "EI/Conflict question answered — depth 1.1/10.",
+      "EI/Conflict question answered — depth 1.1/10.",
+      "EI/Conflict question answered — depth 1.1/10.",
+      "EI/Conflict question answered — depth 1.1/10."
+    ]
+  },
+  "learning_ability": {
+    "score": 1.1,
+    "evidence": [
+      "Scored 1.1/10 on 'Adaptability' question.",
+      "Scored 1.1/10 on 'Adaptability' question.",
+      "Scored 1.1/10 on 'Adaptability' question.",
+      "Scored 1.1/10 on 'Motivation' question."
+    ]
+  },
+  "strengths": [
+    "No standout strengths identified yet — more interview data needed."
+  ],
+  "areas_for_improvement": [
+    "Communication (score: 1.1/10) — could benefit from further development.",
+    "Confidence (score: 1.1/10) — could benefit from further development.",
+    "Teamwork (score: 1.1/10) — could benefit from further development."
+  ],
+  "behavioral_observations": [
+    "Responses were generally brief; candidate may benefit from elaborating more.",
+    "Answers lacked clear structure; consider coaching on the STAR method for behavioral questions.",
+    "Required multiple follow-up prompts to provide sufficient detail — may need encouragement in formal settings.",
+    "Performance was inconsistent; some competency areas showed limited evidence."
+  ],
+  "overall_score": 18.9,
+  "recommendation": "No Hire",
+  "recommendation_reason": "Based on 10 interview questions, the candidate achieved an overall weighted score of 1.89/10. Communication: 1.1/10, Leadership: 5.0/10, Problem Solving: 1.1/10, Teamwork: 1.1/10, Confidence: 1.1/10. The candidate did not demonstrate sufficient competency in the key areas required for this role. A No Hire is recommended at this time.",
+  "confidence_level": "High"
+}

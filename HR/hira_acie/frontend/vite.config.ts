@@ -1,0 +1,33 @@
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+
+export default defineConfig({
+  plugins: [react()],
+  server: {
+    port: 5173,
+    strictPort: true,
+    proxy: {
+      '/api': {
+        target: 'http://127.0.0.1:8000',
+        changeOrigin: true,
+        secure: false,
+        ws: false,
+        configure: (proxy) => {
+          proxy.on('error', (err) => {
+            console.error('[proxy error]', err.message)
+          })
+          proxy.on('proxyReq', (_req, incomingReq) => {
+            console.log('[proxy →]', incomingReq.method, incomingReq.url)
+          })
+          proxy.on('proxyRes', (proxyRes, incomingReq) => {
+            console.log('[proxy ←]', proxyRes.statusCode, incomingReq.url)
+          })
+        },
+      },
+    },
+  },
+  build: {
+    outDir: 'dist',
+    sourcemap: false,
+  },
+})
